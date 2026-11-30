@@ -148,7 +148,8 @@ Titoli, paragrafi e link di navigazione sono in `data/contenuti.ts`; indirizzo, 
 
 - **Hosting**: Vercel (piano gratuito), collegato a questo repository
 - **Dominio**: _(da aggiungere una volta registrato — vedi nota sotto)_
-- Ogni push sul branch `Aggiornamento` ripubblica automaticamente il sito
+- Ogni push su `main` pubblica la **produzione** (il sito visibile a chiunque).
+- Ogni push su `Aggiornamento` genera solo un'**anteprima**: un indirizzo separato, utile per controllare le modifiche, che i visitatori del sito non vedono.
 
 ---
 
