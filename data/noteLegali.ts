@@ -39,7 +39,7 @@ export const blocchiLegali: BloccoLegale[] = [
     righe: [
       {
         prima:
-          'Il presente sito web ha natura puramente informativa/vetrina e non raccoglie dati personali tramite moduli di contatto: il contatto con la scuola avviene esclusivamente tramite link diretto a WhatsApp, gestito da Meta secondo le proprie condizioni d\u2019uso e privacy.',
+          'Il presente sito web ha natura puramente informativa/vetrina e non raccoglie dati personali tramite moduli di contatto: il contatto con la scuola avviene esclusivamente tramite link diretto a WhatsApp, gestito da Meta secondo le proprie condizioni d\'uso e privacy.',
       },
       {
         prima:
