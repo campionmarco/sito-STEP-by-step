@@ -163,4 +163,4 @@ Titoli, paragrafi e link di navigazione sono in `data/contenuti.ts`; indirizzo, 
 
 ---
 
-*Ultimo aggiornamento: Novembre 2026*
+*Ultimo aggiornamento: Dicembre 2026*
