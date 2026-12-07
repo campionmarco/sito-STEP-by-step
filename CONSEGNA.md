@@ -11,6 +11,7 @@ Stato del sito: **online** su https://stepbystepasd.vercel.app
 - Testo della pagina iniziale identico al sito precedente, confrontato carattere per carattere (5.799 caratteri).
 - Title, description, immagini, testi alternativi, link e sitemap identici all'originale.
 - Pagina note legali riportata fedelmente, con l'indicazione di non indicizzare la pagina (noindex).
+- La pagina legale riporta la sede della scuola, Via Corridoni 2, 45100 Rovigo (RO).
 - Google Analytics caricato **solo dopo il consenso** dell'utente al banner cookie; nessuna richiesta a Google prima dell'accettazione.
 - Nessun modulo che raccoglie dati: il sito è una vetrina informativa e non chiede né conserva dati dei visitatori.
 - Font Poppins servito dal sito stesso: nessuna chiamata a server esterni per i caratteri.
@@ -24,7 +25,6 @@ Stato del sito: **online** su https://stepbystepasd.vercel.app
 
 | Punto | Cosa serve |
 |---|---|
-| **Indirizzo della sede** | Il sito riporta "Via Corridoni 2" nella sezione contatti, mentre le note legali indicano "Via Girolamo Savonarola 160". Va indicato quale indirizzo è la sede dei corsi e quale la sede legale, e corretto dove serve. |
 | **Recensioni** | Le 6 testimonianze sono pubblicate con nome o iniziali. Serve conferma che siano reali e che le persone interessate abbiano acconsentito alla pubblicazione (GDPR). |
 | **Foto della galleria** | Se nelle foto compaiono allieve minorenni serve il consenso firmato dei genitori. |
 | **Loghi dei corsi in franchising** | Per Diva's Dance, Balla&Snella, Sit Fit Gym e gli altri marchi in franchising serve l'autorizzazione del franchisor all'uso del marchio sul sito. |
