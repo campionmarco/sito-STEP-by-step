@@ -140,9 +140,9 @@ Titoli, paragrafi e link di navigazione sono in `data/contenuti.ts`; indirizzo, 
 
 ## 🌿 Branch di lavoro
 
-- **`main` non si tocca mai**: tutto il lavoro va sul branch **`Aggiornamento`** (sul remoto: `origin/Aggiornamento`).
-- Prima di iniziare: `git pull` di `Aggiornamento`; dopo le modifiche: commit piccoli e specifici, poi push solo su `Aggiornamento`.
-- Un branch nuovo si crea solo se il proprietario lo chiede esplicitamente.
+- **`main` è la produzione ed è protetto da un ruleset**: niente force push, niente cancellazione. Ogni modifica passa da una **Pull Request**.
+- Si lavora su un **branch dedicato** (`Aggiornamento` o uno nuovo), mai con commit diretti su `main`.
+- Push su `main` = **pubblicazione in produzione**; push su un altro branch = solo **anteprima**.
 
 ---
 
