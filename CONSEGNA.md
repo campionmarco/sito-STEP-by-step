@@ -17,6 +17,7 @@ Stato del sito: **online** su https://stepbystepasd.vercel.app
 - Font Poppins servito dal sito stesso: nessuna chiamata a server esterni per i caratteri.
 - Lingua della pagina dichiarata correttamente (`lang="it"`).
 - Testi alternativi presenti su tutte le 19 immagini.
+- Le 6 recensioni pubblicate sono autentiche e le allieve interessate hanno acconsentito alla pubblicazione.
 - Compilazione automatica a ogni modifica: ogni cambiamento viene compilato da un controllo automatico, così un errore si vede subito.
 
 ---
@@ -25,7 +26,6 @@ Stato del sito: **online** su https://stepbystepasd.vercel.app
 
 | Punto | Cosa serve |
 |---|---|
-| **Recensioni** | Le 6 testimonianze sono pubblicate con nome o iniziali. Serve conferma che siano reali e che le persone interessate abbiano acconsentito alla pubblicazione (GDPR). |
 | **Foto della galleria** | Se nelle foto compaiono allieve minorenni serve il consenso firmato dei genitori. |
 | **Loghi dei corsi in franchising** | Per Diva's Dance, Balla&Snella, Sit Fit Gym e gli altri marchi in franchising serve l'autorizzazione del franchisor all'uso del marchio sul sito. |
 | **Cookie policy** | La pagina note legali spiega Analytics e il consenso, ma non elenca i cookie per nome. Da valutare con il consulente privacy l'aggiunta di un elenco (`_ga`, `_ga_*`, durata, finalità). |
