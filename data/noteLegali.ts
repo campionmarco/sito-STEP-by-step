@@ -22,8 +22,8 @@ export const blocchiLegali: BloccoLegale[] = [
           'Associazione Sportiva Dilettantistica Step by Step ETS - ASD/AC',
       },
       {
-        etichetta: 'Sede legale:',
-        prima: 'Via Girolamo Savonarola 160, 45100 Rovigo (RO)',
+        etichetta: 'Sede:',
+        prima: 'Via Corridoni 2, 45100 Rovigo (RO)',
       },
       { etichetta: 'Partita IVA:', prima: 'IT01640950299' },
       { etichetta: 'Codice Fiscale:', prima: '93043770291' },
