@@ -18,6 +18,8 @@ Stato del sito: **online** su https://stepbystepasd.vercel.app
 - Lingua della pagina dichiarata correttamente (`lang="it"`).
 - Testi alternativi presenti su tutte le 19 immagini.
 - Le 6 recensioni pubblicate sono autentiche e le allieve interessate hanno acconsentito alla pubblicazione.
+- La pagina legale indica titolare, base giuridica, destinatari, tempi di conservazione, diritto di reclamo al Garante ed elenco dei cookie utilizzati.
+- Le sei foto della galleria ritraggono persone adulte o oggetti: non compaiono minorenni.
 - Compilazione automatica a ogni modifica: ogni cambiamento viene compilato da un controllo automatico, così un errore si vede subito.
 
 ---
@@ -26,10 +28,7 @@ Stato del sito: **online** su https://stepbystepasd.vercel.app
 
 | Punto | Cosa serve |
 |---|---|
-| **Foto della galleria** | Se nelle foto compaiono allieve minorenni serve il consenso firmato dei genitori. |
 | **Loghi dei corsi in franchising** | Per Diva's Dance, Balla&Snella, Sit Fit Gym e gli altri marchi in franchising serve l'autorizzazione del franchisor all'uso del marchio sul sito. |
-| **Cookie policy** | La pagina note legali spiega Analytics e il consenso, ma non elenca i cookie per nome. Da valutare con il consulente privacy l'aggiunta di un elenco (`_ga`, `_ga_*`, durata, finalità). |
-| **Privacy policy** | Mancano la durata di conservazione dei dati e il riferimento al diritto di reclamo al Garante. Da integrare con il consulente. |
 | **Condizioni d'uso / termini di servizio** | Non presenti. Su un sito vetrina senza vendite online non sono obbligatorie: la decisione spetta alla scuola. |
 
 ---
@@ -61,3 +60,7 @@ Correggere questi punti **cambia l'aspetto grafico** del sito: serve quindi il v
 ---
 
 Per chiedere modifiche future ai contenuti (corsi, orari, recensioni, foto) è sufficiente intervenire sui file della cartella `data/`, come spiegato nel `README.md`.
+
+---
+
+**Nota.** I testi della pagina legale sono stati completati sui punti richiesti dal GDPR, ma vanno fatti validare dal consulente privacy della scuola prima della pubblicazione definitiva.
