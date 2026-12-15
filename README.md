@@ -98,7 +98,9 @@ L'ID di misurazione **Google Analytics 4** (formato `G-XXXXXXXXXX`) si imposta c
 - In locale: crea un file `.env.local` nella radice del progetto con `NEXT_PUBLIC_GA_ID=G-XXXXXXXXXX`.
 - In produzione: la stessa variabile va impostata nelle impostazioni del progetto su Vercel.
 - Il modello è in `.env.example`.
-- Lo script di Analytics viene caricato **solo dopo il consenso** dell'utente al banner cookie: se la variabile manca o contiene `XXXXXXXXXX`, Analytics non viene caricato.
+- Se la variabile **manca**, il codice usa l'ID di ricaduta `G-M2K0XS64FY` incorporato in `components/Analytics.tsx`: Analytics funziona lo stesso. La variabile serve solo a cambiare ID senza toccare il codice.
+- Se la variabile contiene `XXXXXXXXXX` (il segnaposto del modello), Analytics non viene caricato.
+- Lo script di Analytics viene caricato **solo dopo il consenso** dell'utente al banner cookie.
 
 ---
 
@@ -138,9 +140,9 @@ Titoli, paragrafi e link di navigazione sono in `data/contenuti.ts`; indirizzo, 
 
 ## 🌿 Branch di lavoro
 
-- **`main` non si tocca mai**: tutto il lavoro va sul branch **`Aggiornamento`** (sul remoto: `origin/Aggiornamento`).
-- Prima di iniziare: `git pull` di `Aggiornamento`; dopo le modifiche: commit piccoli e specifici, poi push solo su `Aggiornamento`.
-- Un branch nuovo si crea solo se il proprietario lo chiede esplicitamente.
+- **`main` è la produzione ed è protetto da un ruleset**: niente force push, niente cancellazione. Ogni modifica passa da una **Pull Request**.
+- Si lavora su un **branch dedicato** (`Aggiornamento` o uno nuovo), mai con commit diretti su `main`.
+- Push su `main` = **pubblicazione in produzione**; push su un altro branch = solo **anteprima**.
 
 ---
 
@@ -161,4 +163,4 @@ Titoli, paragrafi e link di navigazione sono in `data/contenuti.ts`; indirizzo, 
 
 ---
 
-*Ultimo aggiornamento: Novembre 2026*
+*Ultimo aggiornamento: Dicembre 2026*
