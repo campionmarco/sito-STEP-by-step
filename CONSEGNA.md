@@ -17,6 +17,7 @@ Stato del sito: **online** su https://stepbystepasd.vercel.app
 - Font Poppins servito dal sito stesso: nessuna chiamata a server esterni per i caratteri.
 - Lingua della pagina dichiarata correttamente (`lang="it"`).
 - Testi alternativi presenti su tutte le 19 immagini.
+- I loghi dei corsi Diva's Dance, Sit Fit Gym, Dance 4 You, You and Me e Dance 4 All sono della scuola. Per Balla&Snella, unico corso in franchising, la scuola conferma di avere l'autorizzazione all'uso del logo.
 - Le 6 recensioni pubblicate sono autentiche e le allieve interessate hanno acconsentito alla pubblicazione.
 - La pagina legale indica titolare, base giuridica, destinatari, tempi di conservazione, diritto di reclamo al Garante ed elenco dei cookie utilizzati.
 - Le sei foto della galleria ritraggono persone adulte o oggetti: non compaiono minorenni.
@@ -28,7 +29,6 @@ Stato del sito: **online** su https://stepbystepasd.vercel.app
 
 | Punto | Cosa serve |
 |---|---|
-| **Loghi dei corsi in franchising** | Per Diva's Dance, Balla&Snella, Sit Fit Gym e gli altri marchi in franchising serve l'autorizzazione del franchisor all'uso del marchio sul sito. |
 | **Condizioni d'uso / termini di servizio** | Non presenti. Su un sito vetrina senza vendite online non sono obbligatorie: la decisione spetta alla scuola. |
 
 ---
