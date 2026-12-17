@@ -667,13 +667,17 @@ h2 {
 }
 
 @media (max-width:768px) {
+/* Su telefono il carosello prende tutta la larghezza: le frecce spariscono e
+   si scorre col dito. La card lascia intravedere la successiva. */
+.recensioni-grid {
+  flex: 1 1 auto;
+  min-width: 0;
+}
 .recensione-card {
-  width: 85vw;
-} /* una card alla volta, quasi piena larghezza, su mobile */
+  width: calc(100% - 40px);
+}
 .recensioni-freccia {
-  width: 34px;
-  height: 34px;
-  font-size: .85rem;
+  display: none;
 }
 }
 
@@ -902,6 +906,11 @@ section, .sezione-speciale {
     flex-direction: column;
     align-items: stretch;
     text-align: center;
+  }
+  /* In colonna il flex-basis del testo diventerebbe un'altezza: il banner
+     resterebbe alto con un vuoto fra testo e pulsanti. */
+  .cookie-banner p {
+    flex: 0 0 auto;
   }
   .cookie-banner-azioni {
     justify-content: center;
